@@ -1,0 +1,536 @@
+{
+  "datos": "sintético",
+  "aviso": "Métricas sobre histórico SINTÉTICO: validan el pipeline, no la capacidad predictiva real.",
+  "horizonte_dias": 21,
+  "particiones": {
+    "train": [
+      "2015-01-01",
+      "2022-12-10"
+    ],
+    "valid": [
+      "2023-01-01",
+      "2023-12-10"
+    ],
+    "test": [
+      "2024-01-01",
+      "2026-11-06"
+    ],
+    "purga_dias": 21,
+    "filas": {
+      "train": 171219,
+      "valid": 28941,
+      "test": 97400
+    },
+    "juegos_test": 300
+  },
+  "hiperparametros": {
+    "learning_rate": 0.05,
+    "max_leaf_nodes": 15,
+    "max_iter": 300,
+    "l2_regularization": 1.0
+  },
+  "busqueda": [
+    {
+      "params": {
+        "learning_rate": 0.05,
+        "max_leaf_nodes": 15,
+        "max_iter": 300,
+        "l2_regularization": 1.0
+      },
+      "log_loss_valid": 0.3835694349988189
+    },
+    {
+      "params": {
+        "learning_rate": 0.05,
+        "max_leaf_nodes": 31,
+        "max_iter": 300,
+        "l2_regularization": 1.0
+      },
+      "log_loss_valid": 0.3930042590089138
+    },
+    {
+      "params": {
+        "learning_rate": 0.03,
+        "max_leaf_nodes": 31,
+        "max_iter": 600,
+        "l2_regularization": 1.0
+      },
+      "log_loss_valid": 0.39118233960264837
+    },
+    {
+      "params": {
+        "learning_rate": 0.1,
+        "max_leaf_nodes": 63,
+        "max_iter": 200,
+        "l2_regularization": 5.0
+      },
+      "log_loss_valid": 0.3989325860725894
+    }
+  ],
+  "coste_espera": 0.05,
+  "clasificacion_test": {
+    "tasa_base": {
+      "n": 97400,
+      "prevalencia": 0.27014373716632445,
+      "brier": 0.19967474427012313,
+      "log_loss": 0.5903564551288991,
+      "ece": 0.050086383718400906,
+      "roc_auc": 0.5,
+      "pr_auc": 0.27014373716632445,
+      "brier_skill": -0.012723515116872308
+    },
+    "calendario": {
+      "n": 97400,
+      "prevalencia": 0.27014373716632445,
+      "brier": 0.16185642122189026,
+      "log_loss": 0.49630840496683415,
+      "ece": 0.049123098450094174,
+      "roc_auc": 0.7358537904975986,
+      "pr_auc": 0.4733062517793625,
+      "brier_skill": 0.1790859457802938
+    },
+    "gbm_sin_calibrar": {
+      "n": 97400,
+      "prevalencia": 0.27014373716632445,
+      "brier": 0.1510360907752934,
+      "log_loss": 0.4603345674562899,
+      "ece": 0.027495002276997332,
+      "roc_auc": 0.7990320840417766,
+      "pr_auc": 0.6194065733110703,
+      "brier_skill": 0.23396521017929828
+    },
+    "gbm_calibrado": {
+      "n": 97400,
+      "prevalencia": 0.27014373716632445,
+      "brier": 0.1506376811501885,
+      "log_loss": 0.4653769609040499,
+      "ece": 0.020620983834441935,
+      "roc_auc": 0.7978338840983288,
+      "pr_auc": 0.6008692685756455,
+      "brier_skill": 0.23598589034827744
+    }
+  },
+  "decision_test": {
+    "siempre_compra": {
+      "coste_espera": 0.05,
+      "dice_espera_pct": 0.0,
+      "precision_espera": null,
+      "recall_espera": 0.0,
+      "ahorro_bruto_pct": 0.0,
+      "ahorro_neto_pct": 0.0,
+      "ahorro_cuando_dice_espera_pct": null
+    },
+    "siempre_espera": {
+      "coste_espera": 0.05,
+      "dice_espera_pct": 1.0,
+      "precision_espera": 0.27014373716632445,
+      "recall_espera": 1.0,
+      "ahorro_bruto_pct": -0.1773662916806464,
+      "ahorro_neto_pct": -0.22736629168064643,
+      "ahorro_cuando_dice_espera_pct": -0.1773662916806464
+    },
+    "calendario": {
+      "coste_espera": 0.05,
+      "dice_espera_pct": 0.7365811088295688,
+      "precision_espera": 0.3329384051405712,
+      "recall_espera": 0.9077987230161143,
+      "ahorro_bruto_pct": 0.15791593783177163,
+      "ahorro_neto_pct": 0.12108688239029318,
+      "ahorro_cuando_dice_espera_pct": 0.2143904261713973
+    },
+    "gbm_calibrado": {
+      "coste_espera": 0.05,
+      "dice_espera_pct": 0.6329979466119097,
+      "precision_espera": 0.3825704739351867,
+      "recall_espera": 0.896435086652478,
+      "ahorro_bruto_pct": 0.15412551281149128,
+      "ahorro_neto_pct": 0.12247561548089582,
+      "ahorro_cuando_dice_espera_pct": 0.24348501229180997
+    },
+    "oraculo": {
+      "coste_espera": 0.05,
+      "dice_espera_pct": 0.2699075975359343,
+      "precision_espera": 1.0,
+      "recall_espera": 0.9991258741258742,
+      "ahorro_bruto_pct": 0.16416190579299045,
+      "ahorro_neto_pct": 0.15066652591619373,
+      "ahorro_cuando_dice_espera_pct": 0.6082152088035783
+    }
+  },
+  "decision_sensibilidad_coste": [
+    {
+      "coste_espera": 0.02,
+      "gbm_ahorro_neto_pct": 0.14604911224201825,
+      "calendario_ahorro_neto_pct": 0.1455613576714242,
+      "oraculo_ahorro_neto_pct": 0.1587676480882704
+    },
+    {
+      "coste_espera": 0.05,
+      "gbm_ahorro_neto_pct": 0.12247561548089582,
+      "calendario_ahorro_neto_pct": 0.12108688239029318,
+      "oraculo_ahorro_neto_pct": 0.15066652591619373
+    },
+    {
+      "coste_espera": 0.1,
+      "gbm_ahorro_neto_pct": 0.09296560522611975,
+      "calendario_ahorro_neto_pct": 0.08973739369982518,
+      "oraculo_ahorro_neto_pct": 0.1371985638901893
+    },
+    {
+      "coste_espera": 0.15,
+      "gbm_ahorro_neto_pct": 0.06945465575236931,
+      "calendario_ahorro_neto_pct": 0.05053704367920181,
+      "oraculo_ahorro_neto_pct": 0.12389781687559238
+    },
+    {
+      "coste_espera": 0.25,
+      "gbm_ahorro_neto_pct": 0.0369643771830739,
+      "calendario_ahorro_neto_pct": 0.03324768645916297,
+      "oraculo_ahorro_neto_pct": 0.09805162884994653
+    }
+  ],
+  "cortes_test": {
+    "a_precio_completo": {
+      "n": 83810,
+      "prevalencia": 0.3067414389690968,
+      "roc_auc": 0.7637514681999316,
+      "brier": 0.16976257971512018
+    },
+    "ya_rebajado": {
+      "n": 13590,
+      "prevalencia": 0.044444444444444446,
+      "roc_auc": 0.8637148589974124,
+      "brier": 0.03269377690196644
+    },
+    "rebaja_steam_en_21d": {
+      "n": 91450,
+      "prevalencia": 0.28612356478950246,
+      "roc_auc": 0.7838377125251179,
+      "brier": 0.15894486468923705
+    },
+    "sin_rebaja_steam_en_21d": {
+      "n": 5950,
+      "prevalencia": 0.02453781512605042,
+      "roc_auc": 0.8185020014538862,
+      "brier": 0.02295837952793553
+    },
+    "juego_con_menos_de_1_anio": {
+      "n": 5367,
+      "prevalencia": 0.2116638718092044,
+      "roc_auc": 0.8351374496090226,
+      "brier": 0.12414101235067657
+    }
+  },
+  "fiabilidad_test": [
+    {
+      "desde": 0.0,
+      "hasta": 0.1,
+      "n": 30658,
+      "prob_media": 0.03719955193622394,
+      "frecuencia_real": 0.05969078217757192
+    },
+    {
+      "desde": 0.1,
+      "hasta": 0.2,
+      "n": 16433,
+      "prob_media": 0.13368024407397056,
+      "frecuencia_real": 0.16758960628004624
+    },
+    {
+      "desde": 0.2,
+      "hasta": 0.3,
+      "n": 20661,
+      "prob_media": 0.272412537851456,
+      "frecuencia_real": 0.28561057064033685
+    },
+    {
+      "desde": 0.3,
+      "hasta": 0.4,
+      "n": 11929,
+      "prob_media": 0.37524398015831273,
+      "frecuencia_real": 0.3751362226506832
+    },
+    {
+      "desde": 0.4,
+      "hasta": 0.5,
+      "n": 4853,
+      "prob_media": 0.44040407146009974,
+      "frecuencia_real": 0.4551823614259221
+    },
+    {
+      "desde": 0.5,
+      "hasta": 0.6,
+      "n": 2912,
+      "prob_media": 0.532569719576791,
+      "frecuencia_real": 0.5611263736263736
+    },
+    {
+      "desde": 0.6,
+      "hasta": 0.7,
+      "n": 3561,
+      "prob_media": 0.6334918938522242,
+      "frecuencia_real": 0.6363381072732378
+    },
+    {
+      "desde": 0.7,
+      "hasta": 0.8,
+      "n": 577,
+      "prob_media": 0.724727504217184,
+      "frecuencia_real": 0.729636048526863
+    },
+    {
+      "desde": 0.8,
+      "hasta": 0.9,
+      "n": 2685,
+      "prob_media": 0.8316231596969372,
+      "frecuencia_real": 0.7653631284916201
+    },
+    {
+      "desde": 0.9,
+      "hasta": 1.0,
+      "n": 3131,
+      "prob_media": 0.9290960591509629,
+      "frecuencia_real": 0.8837432130309805
+    }
+  ],
+  "fiabilidad_test_sin_calibrar": [
+    {
+      "desde": 0.0,
+      "hasta": 0.1,
+      "n": 29701,
+      "prob_media": 0.043301848282664195,
+      "frecuencia_real": 0.05774216356351638
+    },
+    {
+      "desde": 0.1,
+      "hasta": 0.2,
+      "n": 17369,
+      "prob_media": 0.14381226403917052,
+      "frecuencia_real": 0.16494904715297368
+    },
+    {
+      "desde": 0.2,
+      "hasta": 0.3,
+      "n": 11777,
+      "prob_media": 0.24947525012201793,
+      "frecuencia_real": 0.2585548102233166
+    },
+    {
+      "desde": 0.3,
+      "hasta": 0.4,
+      "n": 11311,
+      "prob_media": 0.3498088977432867,
+      "frecuencia_real": 0.3330386349571214
+    },
+    {
+      "desde": 0.4,
+      "hasta": 0.5,
+      "n": 9418,
+      "prob_media": 0.4468731952699203,
+      "frecuencia_real": 0.3749203652580166
+    },
+    {
+      "desde": 0.5,
+      "hasta": 0.6,
+      "n": 5899,
+      "prob_media": 0.5460140053575704,
+      "frecuencia_real": 0.467028309883031
+    },
+    {
+      "desde": 0.6,
+      "hasta": 0.7,
+      "n": 4100,
+      "prob_media": 0.6478818151872849,
+      "frecuencia_real": 0.5895121951219512
+    },
+    {
+      "desde": 0.7,
+      "hasta": 0.8,
+      "n": 3472,
+      "prob_media": 0.749072278185139,
+      "frecuencia_real": 0.7088133640552995
+    },
+    {
+      "desde": 0.8,
+      "hasta": 0.9,
+      "n": 2834,
+      "prob_media": 0.8480557150993897,
+      "frecuencia_real": 0.8341566690190544
+    },
+    {
+      "desde": 0.9,
+      "hasta": 1.0,
+      "n": 1519,
+      "prob_media": 0.9317350563905419,
+      "frecuencia_real": 0.9163923633969717
+    }
+  ],
+  "descuento_esperado_test": {
+    "n": 26312,
+    "mae_modelo": 4.895564653816816,
+    "mae_repite_ultimo_descuento": 5.842999391912436,
+    "mae_mediana_global": 19.763225904530252,
+    "acierto_10_puntos": 0.8817649741562785,
+    "cobertura_p10_p90_sin_ajuste": 0.624543934326543,
+    "cobertura_p10_p90_conformal": 0.8328899361508058,
+    "margen_conformal_puntos": 1.4009659534009367,
+    "anchura_media_intervalo": 16.11212881861448
+  },
+  "importancia_permutacion": [
+    {
+      "feature": "days_to_next_seasonal",
+      "caida_auc": 0.08094351913244195,
+      "std": 0.0011376993893906888
+    },
+    {
+      "feature": "days_to_next_discount_event",
+      "caida_auc": 0.022481428664365383,
+      "std": 0.0001919571627750402
+    },
+    {
+      "feature": "pub_max_cut_365",
+      "caida_auc": 0.022090688935528086,
+      "std": 0.00037997571306237597
+    },
+    {
+      "feature": "seasonal_rate",
+      "caida_auc": 0.013901957729683279,
+      "std": 0.0002576093474715738
+    },
+    {
+      "feature": "price_vs_min",
+      "caida_auc": 0.011569847312523493,
+      "std": 0.00025398165144559166
+    },
+    {
+      "feature": "cut",
+      "caida_auc": 0.01005098561250617,
+      "std": 0.0004780791869950394
+    },
+    {
+      "feature": "days_to_next_big",
+      "caida_auc": 0.007566990943263556,
+      "std": 0.0004501533289262881
+    },
+    {
+      "feature": "sales_365",
+      "caida_auc": 0.007247435836324738,
+      "std": 6.948695717447957e-05
+    },
+    {
+      "feature": "days_since_sale",
+      "caida_auc": 0.006113651742632897,
+      "std": 0.0012015279601771713
+    },
+    {
+      "feature": "active_event_type",
+      "caida_auc": 0.0030904214156893075,
+      "std": 0.0002535269591036912
+    },
+    {
+      "feature": "frac_on_sale_365",
+      "caida_auc": 0.003039082991364128,
+      "std": 0.0006028285903942504
+    },
+    {
+      "feature": "pub_frac_on_sale_365",
+      "caida_auc": 0.0025318275641994146,
+      "std": 0.0004912834337317165
+    },
+    {
+      "feature": "age_days",
+      "caida_auc": 0.0021134591494887203,
+      "std": 0.0001214431001553616
+    },
+    {
+      "feature": "days_since_last_seasonal",
+      "caida_auc": 0.0019632498798274334,
+      "std": 0.0001584361444330938
+    },
+    {
+      "feature": "seasonal_within_horizon",
+      "caida_auc": 0.001825773459999828,
+      "std": 0.00012704576445787455
+    },
+    {
+      "feature": "next_seasonal_type",
+      "caida_auc": 0.001780182399022075,
+      "std": 0.00025013068186300957
+    },
+    {
+      "feature": "regular",
+      "caida_auc": 0.001659860697380407,
+      "std": 0.0003143678390378842
+    },
+    {
+      "feature": "last_sale_cut",
+      "caida_auc": 0.0013324378613059906,
+      "std": 0.00031210731621199875
+    },
+    {
+      "feature": "on_sale",
+      "caida_auc": 0.000786947657285153,
+      "std": 0.0004374429813850999
+    },
+    {
+      "feature": "pub_games",
+      "caida_auc": 0.0007726719483251617,
+      "std": 0.0008923183963098448
+    },
+    {
+      "feature": "regular_vs_first",
+      "caida_auc": 6.40201296574124e-05,
+      "std": 8.708816719966547e-05
+    },
+    {
+      "feature": "max_cut_ever",
+      "caida_auc": 2.162986206055706e-05,
+      "std": 4.9102175922630953e-05
+    },
+    {
+      "feature": "in_last_big_sale",
+      "caida_auc": 1.8094498399586396e-05,
+      "std": 1.0955446799923573e-05
+    },
+    {
+      "feature": "event_within_horizon",
+      "caida_auc": 3.162435004644415e-06,
+      "std": 2.609781166143369e-06
+    },
+    {
+      "feature": "in_discount_event",
+      "caida_auc": 0.0,
+      "std": 0.0
+    },
+    {
+      "feature": "in_seasonal_sale",
+      "caida_auc": 0.0,
+      "std": 0.0
+    },
+    {
+      "feature": "days_in_state",
+      "caida_auc": -4.986588889218287e-07,
+      "std": 0.0007310366315507863
+    },
+    {
+      "feature": "seasonal_sale_day",
+      "caida_auc": -4.969114517516804e-05,
+      "std": 5.772592036604711e-05
+    },
+    {
+      "feature": "month",
+      "caida_auc": -7.584516459091528e-05,
+      "std": 0.00014784286135554684
+    },
+    {
+      "feature": "days_tracked",
+      "caida_auc": -0.0002264550661800572,
+      "std": 0.00031169116364870885
+    },
+    {
+      "feature": "max_cut_365",
+      "caida_auc": -0.0005907211224677189,
+      "std": 5.8836931281015944e-05
+    }
+  ]
+}
