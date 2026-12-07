@@ -1,0 +1,1232 @@
+{
+  "datos": "sintético",
+  "uso": {
+    "periodo": [
+      "2026-09-28",
+      "2026-12-06"
+    ],
+    "resumen": {
+      "visitas": 12196,
+      "unicos_dia_medio": 79.34285714285714,
+      "sesiones": 6758,
+      "busquedas_por_sesion": 0.9988162178159219,
+      "veredictos_por_sesion": 0.8046759396271086,
+      "duracion_mediana_s": 81.246998073,
+      "rebote": 0.44924533885765017,
+      "busquedas_sin_resultado": 0.08,
+      "clic_steam_por_veredicto": 0.22581831555719015
+    },
+    "diario": [
+      {
+        "dia": "2026-09-28",
+        "visitas": 70,
+        "unicos": 28,
+        "sesiones": 36,
+        "busquedas": 39,
+        "veredictos": 34,
+        "clics_steam": 8
+      },
+      {
+        "dia": "2026-09-29",
+        "visitas": 41,
+        "unicos": 20,
+        "sesiones": 22,
+        "busquedas": 22,
+        "veredictos": 19,
+        "clics_steam": 4
+      },
+      {
+        "dia": "2026-09-30",
+        "visitas": 59,
+        "unicos": 24,
+        "sesiones": 33,
+        "busquedas": 31,
+        "veredictos": 26,
+        "clics_steam": 9
+      },
+      {
+        "dia": "2026-10-01",
+        "visitas": 58,
+        "unicos": 29,
+        "sesiones": 34,
+        "busquedas": 31,
+        "veredictos": 24,
+        "clics_steam": 4
+      },
+      {
+        "dia": "2026-10-02",
+        "visitas": 65,
+        "unicos": 33,
+        "sesiones": 40,
+        "busquedas": 33,
+        "veredictos": 25,
+        "clics_steam": 3
+      },
+      {
+        "dia": "2026-10-03",
+        "visitas": 105,
+        "unicos": 40,
+        "sesiones": 58,
+        "busquedas": 63,
+        "veredictos": 47,
+        "clics_steam": 10
+      },
+      {
+        "dia": "2026-10-04",
+        "visitas": 70,
+        "unicos": 32,
+        "sesiones": 40,
+        "busquedas": 36,
+        "veredictos": 30,
+        "clics_steam": 7
+      },
+      {
+        "dia": "2026-10-05",
+        "visitas": 64,
+        "unicos": 34,
+        "sesiones": 41,
+        "busquedas": 30,
+        "veredictos": 23,
+        "clics_steam": 2
+      },
+      {
+        "dia": "2026-10-06",
+        "visitas": 96,
+        "unicos": 41,
+        "sesiones": 52,
+        "busquedas": 55,
+        "veredictos": 44,
+        "clics_steam": 13
+      },
+      {
+        "dia": "2026-10-07",
+        "visitas": 93,
+        "unicos": 46,
+        "sesiones": 52,
+        "busquedas": 51,
+        "veredictos": 41,
+        "clics_steam": 8
+      },
+      {
+        "dia": "2026-10-08",
+        "visitas": 95,
+        "unicos": 44,
+        "sesiones": 53,
+        "busquedas": 52,
+        "veredictos": 42,
+        "clics_steam": 11
+      },
+      {
+        "dia": "2026-10-09",
+        "visitas": 92,
+        "unicos": 41,
+        "sesiones": 50,
+        "busquedas": 53,
+        "veredictos": 42,
+        "clics_steam": 18
+      },
+      {
+        "dia": "2026-10-10",
+        "visitas": 129,
+        "unicos": 53,
+        "sesiones": 67,
+        "busquedas": 74,
+        "veredictos": 62,
+        "clics_steam": 11
+      },
+      {
+        "dia": "2026-10-11",
+        "visitas": 94,
+        "unicos": 43,
+        "sesiones": 51,
+        "busquedas": 53,
+        "veredictos": 43,
+        "clics_steam": 10
+      },
+      {
+        "dia": "2026-10-12",
+        "visitas": 81,
+        "unicos": 37,
+        "sesiones": 48,
+        "busquedas": 41,
+        "veredictos": 33,
+        "clics_steam": 9
+      },
+      {
+        "dia": "2026-10-13",
+        "visitas": 107,
+        "unicos": 47,
+        "sesiones": 58,
+        "busquedas": 67,
+        "veredictos": 49,
+        "clics_steam": 13
+      },
+      {
+        "dia": "2026-10-14",
+        "visitas": 586,
+        "unicos": 267,
+        "sesiones": 327,
+        "busquedas": 318,
+        "veredictos": 259,
+        "clics_steam": 54
+      },
+      {
+        "dia": "2026-10-15",
+        "visitas": 315,
+        "unicos": 141,
+        "sesiones": 165,
+        "busquedas": 181,
+        "veredictos": 150,
+        "clics_steam": 35
+      },
+      {
+        "dia": "2026-10-16",
+        "visitas": 242,
+        "unicos": 98,
+        "sesiones": 128,
+        "busquedas": 146,
+        "veredictos": 114,
+        "clics_steam": 30
+      },
+      {
+        "dia": "2026-10-17",
+        "visitas": 165,
+        "unicos": 71,
+        "sesiones": 86,
+        "busquedas": 94,
+        "veredictos": 79,
+        "clics_steam": 14
+      },
+      {
+        "dia": "2026-10-18",
+        "visitas": 141,
+        "unicos": 65,
+        "sesiones": 80,
+        "busquedas": 74,
+        "veredictos": 61,
+        "clics_steam": 14
+      },
+      {
+        "dia": "2026-10-19",
+        "visitas": 94,
+        "unicos": 44,
+        "sesiones": 50,
+        "busquedas": 52,
+        "veredictos": 44,
+        "clics_steam": 14
+      },
+      {
+        "dia": "2026-10-20",
+        "visitas": 111,
+        "unicos": 51,
+        "sesiones": 64,
+        "busquedas": 62,
+        "veredictos": 47,
+        "clics_steam": 11
+      },
+      {
+        "dia": "2026-10-21",
+        "visitas": 120,
+        "unicos": 54,
+        "sesiones": 68,
+        "busquedas": 67,
+        "veredictos": 52,
+        "clics_steam": 14
+      },
+      {
+        "dia": "2026-10-22",
+        "visitas": 105,
+        "unicos": 51,
+        "sesiones": 61,
+        "busquedas": 55,
+        "veredictos": 44,
+        "clics_steam": 8
+      },
+      {
+        "dia": "2026-10-23",
+        "visitas": 133,
+        "unicos": 72,
+        "sesiones": 82,
+        "busquedas": 69,
+        "veredictos": 51,
+        "clics_steam": 3
+      },
+      {
+        "dia": "2026-10-24",
+        "visitas": 163,
+        "unicos": 70,
+        "sesiones": 88,
+        "busquedas": 86,
+        "veredictos": 75,
+        "clics_steam": 17
+      },
+      {
+        "dia": "2026-10-25",
+        "visitas": 203,
+        "unicos": 82,
+        "sesiones": 108,
+        "busquedas": 122,
+        "veredictos": 95,
+        "clics_steam": 18
+      },
+      {
+        "dia": "2026-10-26",
+        "visitas": 160,
+        "unicos": 71,
+        "sesiones": 83,
+        "busquedas": 94,
+        "veredictos": 77,
+        "clics_steam": 22
+      },
+      {
+        "dia": "2026-10-27",
+        "visitas": 151,
+        "unicos": 64,
+        "sesiones": 84,
+        "busquedas": 80,
+        "veredictos": 67,
+        "clics_steam": 15
+      },
+      {
+        "dia": "2026-10-28",
+        "visitas": 135,
+        "unicos": 68,
+        "sesiones": 81,
+        "busquedas": 74,
+        "veredictos": 54,
+        "clics_steam": 12
+      },
+      {
+        "dia": "2026-10-29",
+        "visitas": 127,
+        "unicos": 62,
+        "sesiones": 74,
+        "busquedas": 65,
+        "veredictos": 53,
+        "clics_steam": 10
+      },
+      {
+        "dia": "2026-10-30",
+        "visitas": 164,
+        "unicos": 71,
+        "sesiones": 83,
+        "busquedas": 101,
+        "veredictos": 81,
+        "clics_steam": 22
+      },
+      {
+        "dia": "2026-10-31",
+        "visitas": 196,
+        "unicos": 85,
+        "sesiones": 105,
+        "busquedas": 109,
+        "veredictos": 91,
+        "clics_steam": 14
+      },
+      {
+        "dia": "2026-11-01",
+        "visitas": 178,
+        "unicos": 74,
+        "sesiones": 89,
+        "busquedas": 103,
+        "veredictos": 89,
+        "clics_steam": 22
+      },
+      {
+        "dia": "2026-11-02",
+        "visitas": 157,
+        "unicos": 70,
+        "sesiones": 87,
+        "busquedas": 90,
+        "veredictos": 70,
+        "clics_steam": 15
+      },
+      {
+        "dia": "2026-11-03",
+        "visitas": 170,
+        "unicos": 76,
+        "sesiones": 90,
+        "busquedas": 102,
+        "veredictos": 80,
+        "clics_steam": 16
+      },
+      {
+        "dia": "2026-11-04",
+        "visitas": 158,
+        "unicos": 77,
+        "sesiones": 88,
+        "busquedas": 84,
+        "veredictos": 70,
+        "clics_steam": 14
+      },
+      {
+        "dia": "2026-11-05",
+        "visitas": 104,
+        "unicos": 53,
+        "sesiones": 60,
+        "busquedas": 58,
+        "veredictos": 44,
+        "clics_steam": 5
+      },
+      {
+        "dia": "2026-11-06",
+        "visitas": 186,
+        "unicos": 91,
+        "sesiones": 108,
+        "busquedas": 93,
+        "veredictos": 78,
+        "clics_steam": 18
+      },
+      {
+        "dia": "2026-11-07",
+        "visitas": 244,
+        "unicos": 98,
+        "sesiones": 120,
+        "busquedas": 154,
+        "veredictos": 124,
+        "clics_steam": 29
+      },
+      {
+        "dia": "2026-11-08",
+        "visitas": 239,
+        "unicos": 108,
+        "sesiones": 134,
+        "busquedas": 135,
+        "veredictos": 105,
+        "clics_steam": 27
+      },
+      {
+        "dia": "2026-11-09",
+        "visitas": 156,
+        "unicos": 79,
+        "sesiones": 96,
+        "busquedas": 82,
+        "veredictos": 60,
+        "clics_steam": 16
+      },
+      {
+        "dia": "2026-11-10",
+        "visitas": 173,
+        "unicos": 84,
+        "sesiones": 101,
+        "busquedas": 88,
+        "veredictos": 72,
+        "clics_steam": 15
+      },
+      {
+        "dia": "2026-11-11",
+        "visitas": 194,
+        "unicos": 96,
+        "sesiones": 117,
+        "busquedas": 96,
+        "veredictos": 77,
+        "clics_steam": 13
+      },
+      {
+        "dia": "2026-11-12",
+        "visitas": 191,
+        "unicos": 96,
+        "sesiones": 112,
+        "busquedas": 99,
+        "veredictos": 79,
+        "clics_steam": 15
+      },
+      {
+        "dia": "2026-11-13",
+        "visitas": 217,
+        "unicos": 95,
+        "sesiones": 116,
+        "busquedas": 115,
+        "veredictos": 101,
+        "clics_steam": 21
+      },
+      {
+        "dia": "2026-11-14",
+        "visitas": 217,
+        "unicos": 98,
+        "sesiones": 121,
+        "busquedas": 116,
+        "veredictos": 96,
+        "clics_steam": 20
+      },
+      {
+        "dia": "2026-11-15",
+        "visitas": 183,
+        "unicos": 96,
+        "sesiones": 116,
+        "busquedas": 84,
+        "veredictos": 67,
+        "clics_steam": 17
+      },
+      {
+        "dia": "2026-11-16",
+        "visitas": 195,
+        "unicos": 84,
+        "sesiones": 101,
+        "busquedas": 115,
+        "veredictos": 94,
+        "clics_steam": 29
+      },
+      {
+        "dia": "2026-11-17",
+        "visitas": 154,
+        "unicos": 72,
+        "sesiones": 84,
+        "busquedas": 95,
+        "veredictos": 70,
+        "clics_steam": 16
+      },
+      {
+        "dia": "2026-11-18",
+        "visitas": 196,
+        "unicos": 96,
+        "sesiones": 113,
+        "busquedas": 112,
+        "veredictos": 83,
+        "clics_steam": 18
+      },
+      {
+        "dia": "2026-11-19",
+        "visitas": 185,
+        "unicos": 82,
+        "sesiones": 97,
+        "busquedas": 114,
+        "veredictos": 88,
+        "clics_steam": 17
+      },
+      {
+        "dia": "2026-11-20",
+        "visitas": 211,
+        "unicos": 92,
+        "sesiones": 113,
+        "busquedas": 121,
+        "veredictos": 98,
+        "clics_steam": 20
+      },
+      {
+        "dia": "2026-11-21",
+        "visitas": 286,
+        "unicos": 120,
+        "sesiones": 152,
+        "busquedas": 154,
+        "veredictos": 134,
+        "clics_steam": 35
+      },
+      {
+        "dia": "2026-11-22",
+        "visitas": 265,
+        "unicos": 133,
+        "sesiones": 152,
+        "busquedas": 152,
+        "veredictos": 113,
+        "clics_steam": 27
+      },
+      {
+        "dia": "2026-11-23",
+        "visitas": 205,
+        "unicos": 95,
+        "sesiones": 116,
+        "busquedas": 110,
+        "veredictos": 89,
+        "clics_steam": 22
+      },
+      {
+        "dia": "2026-11-24",
+        "visitas": 193,
+        "unicos": 84,
+        "sesiones": 102,
+        "busquedas": 111,
+        "veredictos": 91,
+        "clics_steam": 23
+      },
+      {
+        "dia": "2026-11-25",
+        "visitas": 225,
+        "unicos": 94,
+        "sesiones": 121,
+        "busquedas": 125,
+        "veredictos": 104,
+        "clics_steam": 26
+      },
+      {
+        "dia": "2026-11-26",
+        "visitas": 226,
+        "unicos": 103,
+        "sesiones": 136,
+        "busquedas": 117,
+        "veredictos": 90,
+        "clics_steam": 15
+      },
+      {
+        "dia": "2026-11-27",
+        "visitas": 235,
+        "unicos": 105,
+        "sesiones": 132,
+        "busquedas": 131,
+        "veredictos": 103,
+        "clics_steam": 26
+      },
+      {
+        "dia": "2026-11-28",
+        "visitas": 277,
+        "unicos": 132,
+        "sesiones": 150,
+        "busquedas": 163,
+        "veredictos": 127,
+        "clics_steam": 32
+      },
+      {
+        "dia": "2026-11-29",
+        "visitas": 243,
+        "unicos": 121,
+        "sesiones": 144,
+        "busquedas": 122,
+        "veredictos": 99,
+        "clics_steam": 19
+      },
+      {
+        "dia": "2026-11-30",
+        "visitas": 231,
+        "unicos": 100,
+        "sesiones": 119,
+        "busquedas": 140,
+        "veredictos": 112,
+        "clics_steam": 30
+      },
+      {
+        "dia": "2026-12-01",
+        "visitas": 209,
+        "unicos": 103,
+        "sesiones": 122,
+        "busquedas": 108,
+        "veredictos": 87,
+        "clics_steam": 20
+      },
+      {
+        "dia": "2026-12-02",
+        "visitas": 210,
+        "unicos": 89,
+        "sesiones": 111,
+        "busquedas": 124,
+        "veredictos": 99,
+        "clics_steam": 20
+      },
+      {
+        "dia": "2026-12-03",
+        "visitas": 223,
+        "unicos": 114,
+        "sesiones": 130,
+        "busquedas": 112,
+        "veredictos": 93,
+        "clics_steam": 19
+      },
+      {
+        "dia": "2026-12-04",
+        "visitas": 189,
+        "unicos": 89,
+        "sesiones": 109,
+        "busquedas": 87,
+        "veredictos": 80,
+        "clics_steam": 13
+      },
+      {
+        "dia": "2026-12-05",
+        "visitas": 316,
+        "unicos": 132,
+        "sesiones": 164,
+        "busquedas": 185,
+        "veredictos": 152,
+        "clics_steam": 36
+      },
+      {
+        "dia": "2026-12-06",
+        "visitas": 325,
+        "unicos": 144,
+        "sesiones": 183,
+        "busquedas": 173,
+        "veredictos": 142,
+        "clics_steam": 35
+      }
+    ],
+    "embudo": [
+      {
+        "paso": "Entra",
+        "evento": "page_view",
+        "sesiones": 6758,
+        "pct_del_total": 1.0,
+        "pct_del_anterior": 1.0
+      },
+      {
+        "paso": "Busca",
+        "evento": "search",
+        "sesiones": 3722,
+        "pct_del_total": 0.5507546611423498,
+        "pct_del_anterior": 0.5507546611423498
+      },
+      {
+        "paso": "Ve veredicto",
+        "evento": "verdict_view",
+        "sesiones": 3300,
+        "pct_del_total": 0.48831015093222846,
+        "pct_del_anterior": 0.8866200967221923
+      },
+      {
+        "paso": "Va a Steam",
+        "evento": "steam_click",
+        "sesiones": 1073,
+        "pct_del_total": 0.15877478543947915,
+        "pct_del_anterior": 0.32515151515151514
+      }
+    ],
+    "juegos_top": [
+      {
+        "appid": 100620,
+        "n": 5436,
+        "pct": 0.9996322177271055
+      },
+      {
+        "appid": 100190,
+        "n": 1,
+        "pct": 0.00018389113644722325
+      },
+      {
+        "appid": 100450,
+        "n": 1,
+        "pct": 0.00018389113644722325
+      }
+    ],
+    "funciones_top": [
+      {
+        "funcion": "grafico_precio",
+        "n": 1665,
+        "pct": 0.24637466706126074
+      },
+      {
+        "funcion": "explicacion_modelo",
+        "n": 1039,
+        "pct": 0.15374371115714708
+      },
+      {
+        "funcion": "calendario_rebajas",
+        "n": 624,
+        "pct": 0.0923350103580941
+      },
+      {
+        "funcion": "como_funciona",
+        "n": 521,
+        "pct": 0.0770938147380882
+      },
+      {
+        "funcion": "cambiar_coste_espera",
+        "n": 384,
+        "pct": 0.05682154483575022
+      },
+      {
+        "funcion": "compartir",
+        "n": 276,
+        "pct": 0.040840485350695475
+      }
+    ],
+    "veredictos": [
+      {
+        "veredicto": "compra ya",
+        "vistos": 3248,
+        "pct_vistos": 0.5972784111805811,
+        "clics_steam": 1047,
+        "tasa_clic": 0.32235221674876846
+      },
+      {
+        "veredicto": "espera",
+        "vistos": 2190,
+        "pct_vistos": 0.4027215888194189,
+        "clics_steam": 181,
+        "tasa_clic": 0.08264840182648402
+      }
+    ],
+    "procedencia": [
+      {
+        "origen": "directo",
+        "n": 2690,
+        "pct": 0.3980467593962711
+      },
+      {
+        "origen": "google.com",
+        "n": 1697,
+        "pct": 0.25110979579757325
+      },
+      {
+        "origen": "reddit.com",
+        "n": 999,
+        "pct": 0.14782480023675643
+      },
+      {
+        "origen": "linkedin.com",
+        "n": 678,
+        "pct": 0.10032554010062149
+      },
+      {
+        "origen": "forocoches.com",
+        "n": 349,
+        "pct": 0.05164249778040841
+      },
+      {
+        "origen": "x.com",
+        "n": 345,
+        "pct": 0.05105060668836934
+      }
+    ],
+    "dispositivo": [
+      {
+        "dispositivo": "mobile",
+        "n": 3661,
+        "pct": 0.5417283219887541
+      },
+      {
+        "dispositivo": "desktop",
+        "n": 2771,
+        "pct": 0.41003255401006217
+      },
+      {
+        "dispositivo": "tablet",
+        "n": 326,
+        "pct": 0.048239124001183784
+      }
+    ],
+    "pais": [
+      {
+        "pais": "ES",
+        "n": 4188,
+        "pct": 0.6197099733649009
+      },
+      {
+        "pais": "MX",
+        "n": 803,
+        "pct": 0.11882213672684226
+      },
+      {
+        "pais": "AR",
+        "n": 518,
+        "pct": 0.0766498964190589
+      },
+      {
+        "pais": "CO",
+        "n": 496,
+        "pct": 0.07339449541284404
+      },
+      {
+        "pais": "US",
+        "n": 403,
+        "pct": 0.05963302752293578
+      },
+      {
+        "pais": "CL",
+        "n": 350,
+        "pct": 0.05179047055341817
+      }
+    ],
+    "semana_vs_anterior": {
+      "visitas": {
+        "ultimos_7": 1703,
+        "anteriores_7": 1604,
+        "cambio": 0.061720698254364104
+      },
+      "unicos": {
+        "ultimos_7": 771,
+        "anteriores_7": 734,
+        "cambio": 0.05040871934604896
+      },
+      "sesiones": {
+        "ultimos_7": 938,
+        "anteriores_7": 901,
+        "cambio": 0.04106548279689237
+      },
+      "busquedas": {
+        "ultimos_7": 929,
+        "anteriores_7": 879,
+        "cambio": 0.056882821387940874
+      },
+      "veredictos": {
+        "ultimos_7": 765,
+        "anteriores_7": 703,
+        "cambio": 0.08819345661450928
+      },
+      "clics_steam": {
+        "ultimos_7": 173,
+        "anteriores_7": 163,
+        "cambio": 0.06134969325153383
+      }
+    }
+  },
+  "modelo": {
+    "total": {
+      "veredictos": 14550,
+      "vencidos": 11371,
+      "clasificacion": {
+        "n": 11371,
+        "prevalencia": 0.351684108697564,
+        "brier": 0.1687322717243428,
+        "log_loss": 0.5108512107395177,
+        "ece": 0.06748591199673455,
+        "roc_auc": 0.8008033275274868,
+        "pr_auc": 0.7335464674756547,
+        "brier_skill": 0.2599539548793881
+      },
+      "calibracion": [
+        {
+          "desde": 0.0,
+          "hasta": 0.1,
+          "n": 1083,
+          "prob_media": 0.0680450269405523,
+          "frecuencia_real": 0.08587257617728532
+        },
+        {
+          "desde": 0.1,
+          "hasta": 0.2,
+          "n": 1993,
+          "prob_media": 0.15132048102027904,
+          "frecuencia_real": 0.12242849974912193
+        },
+        {
+          "desde": 0.2,
+          "hasta": 0.3,
+          "n": 2095,
+          "prob_media": 0.2447623757460882,
+          "frecuencia_real": 0.22004773269689737
+        },
+        {
+          "desde": 0.3,
+          "hasta": 0.4,
+          "n": 1328,
+          "prob_media": 0.34497342939630327,
+          "frecuencia_real": 0.27786144578313254
+        },
+        {
+          "desde": 0.4,
+          "hasta": 0.5,
+          "n": 879,
+          "prob_media": 0.4475313366448431,
+          "frecuencia_real": 0.2696245733788396
+        },
+        {
+          "desde": 0.5,
+          "hasta": 0.6,
+          "n": 848,
+          "prob_media": 0.5511132004214118,
+          "frecuencia_real": 0.3738207547169811
+        },
+        {
+          "desde": 0.6,
+          "hasta": 0.7,
+          "n": 958,
+          "prob_media": 0.6507827679629371,
+          "frecuencia_real": 0.569937369519833
+        },
+        {
+          "desde": 0.7,
+          "hasta": 0.8,
+          "n": 858,
+          "prob_media": 0.7497997127834988,
+          "frecuencia_real": 0.6083916083916084
+        },
+        {
+          "desde": 0.8,
+          "hasta": 0.9,
+          "n": 828,
+          "prob_media": 0.8495611330029647,
+          "frecuencia_real": 0.8828502415458938
+        },
+        {
+          "desde": 0.9,
+          "hasta": 1.0,
+          "n": 501,
+          "prob_media": 0.9231018096341921,
+          "frecuencia_real": 0.9560878243512974
+        }
+      ],
+      "valor_usuario": {
+        "n": 11371,
+        "dice_espera_pct": 0.7918388884003166,
+        "precision_espera": 0.4055975122167925,
+        "recall_espera": 0.9132283070767692,
+        "ahorro_neto_pct": 0.1046415914767496,
+        "ahorro_cuando_dice_espera_pct": 0.18215010402955573,
+        "ahorro_maximo_posible_pct": 0.13693025927198665
+      }
+    },
+    "semanal": [
+      {
+        "semana": "2026-08-31",
+        "veredictos": 900,
+        "prob_media": 0.3202256768479856,
+        "pct_espera": 0.7244444444444444,
+        "psi": 0.735090975740387,
+        "vencidos": 900,
+        "tasa_bajada_real": 0.33666666666666667,
+        "prob_media_vencidos": 0.3202256768479856,
+        "n_independientes": 150,
+        "ece_independientes": 0.08116802870019531,
+        "ece_umbral": 0.12829462520703375,
+        "z_calibracion": -0.9036643276554797,
+        "roc_auc": 0.7037331873890906,
+        "brier": 0.19728576287437793,
+        "ece": 0.07386118183392257,
+        "ahorro_neto_pct": 0.0894349752179192
+      },
+      {
+        "semana": "2026-09-07",
+        "veredictos": 1050,
+        "prob_media": 0.5447015865750349,
+        "pct_espera": 0.8466666666666667,
+        "psi": 0.04560692523770854,
+        "vencidos": 1041,
+        "tasa_bajada_real": 0.5782901056676273,
+        "prob_media_vencidos": 0.5465789267464426,
+        "n_independientes": 149,
+        "ece_independientes": 0.08655218937552928,
+        "ece_umbral": 0.12464670615124454,
+        "z_calibracion": -0.8424005783431934,
+        "roc_auc": 0.768533513951218,
+        "brier": 0.19635988345642522,
+        "ece": 0.07855441397179208,
+        "ahorro_neto_pct": 0.19137063137889176
+      },
+      {
+        "semana": "2026-09-14",
+        "veredictos": 1050,
+        "prob_media": 0.594208555777869,
+        "pct_espera": 0.7857142857142857,
+        "psi": 0.13427162682632515,
+        "vencidos": 1049,
+        "tasa_bajada_real": 0.6148713060057197,
+        "prob_media_vencidos": 0.5946842946069101,
+        "n_independientes": 150,
+        "ece_independientes": 0.08168601004870635,
+        "ece_umbral": 0.12857788543599086,
+        "z_calibracion": -1.319078060127403,
+        "roc_auc": 0.8431710031468262,
+        "brier": 0.15883467370399368,
+        "ece": 0.0571422452141745,
+        "ahorro_neto_pct": 0.22585103726909964
+      },
+      {
+        "semana": "2026-09-21",
+        "veredictos": 1050,
+        "prob_media": 0.7411946050874442,
+        "pct_espera": 0.9628571428571429,
+        "psi": 1.721236532065872,
+        "vencidos": 1050,
+        "tasa_bajada_real": 0.7466666666666667,
+        "prob_media_vencidos": 0.7411946050874442,
+        "n_independientes": 150,
+        "ece_independientes": 0.07089434420713248,
+        "ece_umbral": 0.12543327030222254,
+        "z_calibracion": -0.2707312259625844,
+        "roc_auc": 0.7777399493632039,
+        "brier": 0.15502776888397268,
+        "ece": 0.047305222592210046,
+        "ahorro_neto_pct": 0.29247679233259555
+      },
+      {
+        "semana": "2026-09-28",
+        "veredictos": 1050,
+        "prob_media": 0.4000868960796617,
+        "pct_espera": 0.5847619047619048,
+        "psi": 0.259614622979817,
+        "vencidos": 1050,
+        "tasa_bajada_real": 0.39714285714285713,
+        "prob_media_vencidos": 0.4000868960796617,
+        "n_independientes": 150,
+        "ece_independientes": 0.05691039923713841,
+        "ece_umbral": 0.12667455289106894,
+        "z_calibracion": 0.05271877703468914,
+        "roc_auc": 0.8806187277666018,
+        "brier": 0.13027316065204,
+        "ece": 0.03825278352594576,
+        "ahorro_neto_pct": 0.1351479327824813
+      },
+      {
+        "semana": "2026-10-05",
+        "veredictos": 1050,
+        "prob_media": 0.29834273569474273,
+        "pct_espera": 0.5961904761904762,
+        "psi": 0.16267242810057622,
+        "vencidos": 1050,
+        "tasa_bajada_real": 0.2885714285714286,
+        "prob_media_vencidos": 0.29834273569474273,
+        "n_independientes": 150,
+        "ece_independientes": 0.08799513191939733,
+        "ece_umbral": 0.1164091891678799,
+        "z_calibracion": 0.023606274652485163,
+        "roc_auc": 0.7281557473016378,
+        "brier": 0.17821791527174657,
+        "ece": 0.061022008319436355,
+        "ahorro_neto_pct": 0.0633111883414369
+      },
+      {
+        "semana": "2026-10-12",
+        "veredictos": 1050,
+        "prob_media": 0.22765991953948192,
+        "pct_espera": 0.6628571428571428,
+        "psi": 0.2617587597602257,
+        "vencidos": 1050,
+        "tasa_bajada_real": 0.15333333333333332,
+        "prob_media_vencidos": 0.22765991953948192,
+        "n_independientes": 150,
+        "ece_independientes": 0.06578023247990265,
+        "ece_umbral": 0.11326911316375492,
+        "z_calibracion": 2.0326759436670585,
+        "roc_auc": 0.7069007678388028,
+        "brier": 0.12978489066493462,
+        "ece": 0.07432658620614861,
+        "ahorro_neto_pct": 0.02122469166387994
+      },
+      {
+        "semana": "2026-10-19",
+        "veredictos": 1050,
+        "prob_media": 0.2945881247473309,
+        "pct_espera": 0.8790476190476191,
+        "psi": 0.037849940590469706,
+        "vencidos": 1048,
+        "tasa_bajada_real": 0.17270992366412213,
+        "prob_media_vencidos": 0.29462335304309384,
+        "n_independientes": 150,
+        "ece_independientes": 0.08221000957442202,
+        "ece_umbral": 0.11074162696553803,
+        "z_calibracion": 2.527701063166162,
+        "roc_auc": 0.7052132520216406,
+        "brier": 0.15458533211351555,
+        "ece": 0.12191342937897165,
+        "ahorro_neto_pct": 0.027248956988636202
+      },
+      {
+        "semana": "2026-10-26",
+        "veredictos": 1050,
+        "prob_media": 0.26215661552957953,
+        "pct_espera": 0.7676190476190476,
+        "psi": 0.056611654179254456,
+        "vencidos": 1042,
+        "tasa_bajada_real": 0.14875239923224567,
+        "prob_media_vencidos": 0.26236665178127755,
+        "n_independientes": 150,
+        "ece_independientes": 0.14792227957069864,
+        "ece_umbral": 0.12770652236200283,
+        "z_calibracion": 3.4924825273439346,
+        "roc_auc": 0.5926101029203186,
+        "brier": 0.1428541019543413,
+        "ece": 0.14427935186734814,
+        "ahorro_neto_pct": 0.009025345179941902
+      },
+      {
+        "semana": "2026-11-02",
+        "veredictos": 1050,
+        "prob_media": 0.3675947590885682,
+        "pct_espera": 0.9247619047619048,
+        "psi": 0.5665094679047825,
+        "vencidos": 1041,
+        "tasa_bajada_real": 0.19404418828049952,
+        "prob_media_vencidos": 0.3670626497878099,
+        "n_independientes": 150,
+        "ece_independientes": 0.15947090810493292,
+        "ece_umbral": 0.1356544387320558,
+        "z_calibracion": 3.558386283962327,
+        "roc_auc": 0.6316719574222023,
+        "brier": 0.19210493828905684,
+        "ece": 0.18399594417640017,
+        "ahorro_neto_pct": 0.03503914401715518
+      },
+      {
+        "semana": "2026-11-09",
+        "veredictos": 1050,
+        "prob_media": 0.4225348365998397,
+        "pct_espera": 0.96,
+        "psi": 1.4248155548995176,
+        "vencidos": 1050,
+        "tasa_bajada_real": 0.2342857142857143,
+        "prob_media_vencidos": 0.4225348365998397,
+        "n_independientes": 150,
+        "ece_independientes": 0.20720708081472983,
+        "ece_umbral": 0.1392222832273893,
+        "z_calibracion": 5.393869652576893,
+        "roc_auc": 0.6169002548234438,
+        "brier": 0.22500923666696124,
+        "ece": 0.1972920716528283,
+        "ahorro_neto_pct": 0.05814075497658901
+      },
+      {
+        "semana": "2026-11-16",
+        "veredictos": 1050,
+        "prob_media": 0.2647024791070609,
+        "pct_espera": 0.7923809523809524,
+        "psi": 1.0860869053485536
+      },
+      {
+        "semana": "2026-11-23",
+        "veredictos": 1050,
+        "prob_media": 0.5004394682698222,
+        "pct_espera": 0.9057142857142857,
+        "psi": 0.15005859542066022
+      },
+      {
+        "semana": "2026-11-30",
+        "veredictos": 1050,
+        "prob_media": 0.6829943319848767,
+        "pct_espera": 0.9704761904761905,
+        "psi": 0.3692212803331305
+      }
+    ],
+    "avisos": [
+      {
+        "semana": "2026-10-26",
+        "nivel": "rojo",
+        "tipo": "concepto",
+        "detalle": "El modelo sobreestima las bajadas: predice 26%, bajan 15%"
+      },
+      {
+        "semana": "2026-11-02",
+        "nivel": "rojo",
+        "tipo": "concepto",
+        "detalle": "El modelo sobreestima las bajadas: predice 37%, bajan 19%"
+      },
+      {
+        "semana": "2026-11-02",
+        "nivel": "ambar",
+        "tipo": "calibracion",
+        "detalle": "ECE = 0.159 (un veredicto por juego) dos semanas seguidas por encima de lo esperable por azar (0.136)"
+      },
+      {
+        "semana": "2026-11-02",
+        "nivel": "ambar",
+        "tipo": "acierto",
+        "detalle": "ROC AUC 0.632 frente a 0.786 offline, dos semanas seguidas"
+      },
+      {
+        "semana": "2026-11-09",
+        "nivel": "rojo",
+        "tipo": "concepto",
+        "detalle": "El modelo sobreestima las bajadas: predice 42%, bajan 23%"
+      },
+      {
+        "semana": "2026-11-09",
+        "nivel": "ambar",
+        "tipo": "calibracion",
+        "detalle": "ECE = 0.207 (un veredicto por juego) dos semanas seguidas por encima de lo esperable por azar (0.139)"
+      },
+      {
+        "semana": "2026-11-09",
+        "nivel": "ambar",
+        "tipo": "acierto",
+        "detalle": "ROC AUC 0.617 frente a 0.786 offline, dos semanas seguidas"
+      }
+    ],
+    "referencia_offline": {
+      "n": 54526,
+      "prevalencia": 0.4017899717565932,
+      "brier": 0.18240910182116268,
+      "log_loss": 0.5453409673619676,
+      "ece": 0.03245996205889864,
+      "roc_auc": 0.7858415918650574,
+      "pr_auc": 0.7133882323553814,
+      "brier_skill": 0.24108397609343069
+    }
+  }
+}
