@@ -48,10 +48,24 @@ python scripts/train_model.py --data-dir data/itad --label real
   con intervalo p10–p90 ajustado con conformal; veredicto por valor esperado
   (*espera si probabilidad × ahorro supera el coste de esperar*).
 
+## Panel privado de KPIs (/admin)
+Plan de medición sin cookies en [`docs/plan_medicion.md`](docs/plan_medicion.md).
+
+```bash
+python scripts/kpi_report.py   # reports/kpis_sintetico.{json,md} con datos SINTÉTICOS
+```
+
+- `analytics.py`: visitas, únicos por día, sesiones, embudo, funciones y juegos más usados.
+- `monitoring.py`: seguimiento del modelo en producción. Cruza cada veredicto con el precio
+  real 21 días después: acierto, calibración, ahorro real y avisos de deriva.
+- `synthetic_usage.py`: tráfico y veredictos inventados, con una deriva puesta a propósito
+  para comprobar que los avisos la detectan.
+
 ## Estructura
 ```
 src/compro_o_espero/   itad.py, steam.py, catalog.py, http.py, sales_calendar.py,
-                       history.py, synthetic.py, features.py, model.py, report.py
+                       history.py, synthetic.py, features.py, model.py, report.py,
+                       analytics.py, monitoring.py, synthetic_usage.py
 scripts/               comandos de recogida de datos
 tests/                 tests sin red
 data/                  catálogo y datos recogidos
